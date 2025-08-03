@@ -1,13 +1,15 @@
 package com.example;
 
+import org.example.Course;
+import org.example.CourseRecommender;
 import org.springframework.context.annotation.Primary;
 import org.springframework.stereotype.Component;
 
 import java.util.ArrayList;
 import java.util.List;
 
-@Component
-@Primary
+//@Component
+//@Primary
 public class FirstRecommender implements CourseRecommender {
     private List<Course> courses = new ArrayList<>();
 
